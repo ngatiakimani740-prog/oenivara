@@ -1,0 +1,1011 @@
+/* OENIVARA — WEBSITE STYLING */
+
+/* 1. Basic setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f8f5ef;
+    color: #25201e;
+    line-height: 1.6;
+}
+
+/* 2. Navigation */
+header {
+    background-color: #241316;
+    padding: 22px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #f8f5ef;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #c49a54;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #f8f5ef;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c49a54;
+}
+
+/* 3. Hero section */
+.hero {
+    min-height: 580px;
+    background: linear-gradient(
+        rgba(36, 19, 22, 0.82),
+        rgba(36, 19, 22, 0.82)
+    ),
+    url("https://images.unsplash.com/photo-1510812431401-41d2bd2722f3")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: #ffffff;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #c49a54;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #e4dcd6;
+    max-width: 500px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #c49a54;
+    color: #241316;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #e0bd7b;
+}
+
+/* 4. Introduction */
+.introduction {
+    text-align: center;
+    padding: 90px 10%;
+    max-width: 950px;
+    margin: auto;
+}
+
+.introduction h2 {
+    font-size: 38px;
+    color: #541e2b;
+    margin-bottom: 20px;
+}
+
+.introduction p:last-child {
+    color: #625a55;
+    font-size: 17px;
+}
+
+/* 5. Explore section */
+.explore {
+    padding: 80px 8%;
+    background-color: #eee8df;
+    text-align: center;
+}
+
+.explore h2 {
+    color: #541e2b;
+    font-size: 34px;
+    margin-bottom: 45px;
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.explore-card {
+    background-color: #ffffff;
+    padding: 40px 25px;
+    border-bottom: 3px solid #c49a54;
+    transition: transform 0.3s;
+}
+
+.explore-card:hover {
+    transform: translateY(-7px);
+}
+
+.explore-card h3 {
+    color: #541e2b;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.explore-card p {
+    color: #625a55;
+}
+
+/* 6. Footer */
+footer {
+    background-color: #241316;
+    color: #f8f5ef;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+    color: #c49a54;
+}
+
+footer p {
+    color: #d2c7c0;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* 7. Mobile responsiveness */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 60px 8%;
+    }
+
+    .explore-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .introduction h2 {
+        font-size: 30px;
+    }
+}
+/* WINE SCHOOL SECTION */
+
+.wine-school {
+    padding: 100px 8%;
+    background: #f8f5ef;
+    color: #25231f;
+    text-align: center;
+}
+
+.section-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-subtitle {
+    color: #9b7545;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.wine-school h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-family: Georgia, serif;
+}
+
+.section-description {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    line-height: 1.8;
+    color: #666;
+}
+
+.school-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.school-card {
+    background: #ffffff;
+    padding: 40px 25px;
+    border-radius: 8px;
+    border: 1px solid #e8e0d4;
+    transition: 0.3s ease;
+}
+
+.school-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.school-card h3 {
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+    color: #563b2c;
+}
+
+.school-card p {
+    color: #777;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .school-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wine-school h2 {
+        font-size: 32px;
+    }
+}
+/* OENIVARA PREMIUM FINISH */
+
+:root {
+    --wine: #641c2b;
+    --burgundy: #241316;
+    --gold: #c49a54;
+    --cream: #f8f5ef;
+    --dark: #25201e;
+}
+
+/* Overall refinement */
+body {
+    background: var(--cream);
+    color: var(--dark);
+}
+
+/* Navigation refinement */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+}
+
+/* Section headings */
+.introduction h2,
+.explore h2,
+.wine-school h2 {
+    color: var(--wine);
+    letter-spacing: 1px;
+}
+
+/* Explore cards */
+.explore-card {
+    border-radius: 8px;
+    box-shadow: 0 5px 18px rgba(36,19,22,0.06);
+    transition: all 0.35s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 14px 30px rgba(36,19,22,0.13);
+}
+
+/* Wine School cards */
+.school-card {
+    border-top: 3px solid var(--gold);
+    box-shadow: 0 5px 18px rgba(36,19,22,0.06);
+}
+
+.school-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 14px 30px rgba(36,19,22,0.13);
+}
+
+/* Footer */
+footer {
+    border-top: 3px solid var(--gold);
+}
+
+/* Consistent transitions */
+a {
+    transition: all 0.3s ease;
+}
+/* EXPLORE SECTION */
+
+.explore {
+    padding: 80px 8%;
+    background: #f8f5ef;
+    text-align: center;
+}
+
+.explore h2 {
+    font-size: 36px;
+    color: #3b1824;
+    margin-bottom: 15px;
+}
+
+.explore-intro {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 45px;
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.explore-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-8px);
+}
+
+.explore-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.explore-card-content {
+    padding: 25px;
+}
+
+.explore-card h3 {
+    color: #3b1824;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.explore-card p {
+    color: #666;
+    line-height: 1.6;
+}
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+    .explore-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .explore {
+        padding: 55px 5%;
+    }
+
+    .explore h2 {
+        font-size: 28px;
+    }
+
+    .explore-intro {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .explore-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .explore-card img {
+        height: 220px;
+    }
+}
+/* WINE SCHOOL SECTION */
+
+.wine-school {
+    padding: 90px 8%;
+    background: #fff;
+}
+
+.wine-school-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.section-subtitle {
+    color: #a17a45;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.wine-school-heading h2 {
+    color: #3b1824;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.wine-school-heading p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.school-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.school-card {
+    padding: 30px;
+    background: #f8f5ef;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.school-card:hover {
+    transform: translateY(-6px);
+}
+
+.school-card span {
+    color: #a17a45;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.school-card h3 {
+    color: #3b1824;
+    margin: 15px 0 10px;
+}
+
+.school-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* MOBILE WINE SCHOOL */
+
+@media (max-width: 900px) {
+    .school-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .wine-school {
+        padding: 60px 5%;
+    }
+
+    .wine-school-heading h2 {
+        font-size: 28px;
+    }
+
+    .school-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* WINE LESSON SECTION */
+
+.lesson-section {
+    padding: 80px 10%;
+    background: #f8f5ef;
+    max-width: 100%;
+}
+
+.lesson-section h2 {
+    color: #3b1824;
+    font-size: 36px;
+    margin: 15px 0 25px;
+}
+
+.lesson-section h3 {
+    color: #3b1824;
+    margin: 30px 0 12px;
+}
+
+.lesson-section p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 800px;
+}
+/* WINE SCHOOL LESSON DESIGN */
+
+.lesson-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.lesson-intro {
+    font-size: 19px;
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 45px;
+}
+
+.lesson-topic {
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 4px solid #a17a45;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.lesson-topic h3 {
+    color: #3b1824;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.lesson-topic p,
+.lesson-topic li {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.lesson-topic ul {
+    padding-left: 22px;
+}
+
+.lesson-topic li {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    .lesson-topic {
+        padding: 22px;
+    }
+
+    .lesson-topic h3 {
+        font-size: 20px;
+    }
+
+    .lesson-intro {
+        font-size: 16px;
+    }
+}
+/* WINE CATEGORY CARDS */
+
+.wine-category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.wine-category {
+    background: #f8f5ef;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.wine-category:hover {
+    transform: translateY(-5px);
+}
+
+.wine-category img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.wine-category h4 {
+    color: #3b1824;
+    font-size: 20px;
+    margin: 18px 18px 8px;
+}
+
+.wine-category p {
+    padding: 0 18px 18px;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .wine-category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wine-category img {
+        height: 200px;
+    }
+}
+/* OENIVARA WINE QUIZ */
+
+.wine-quiz {
+    max-width: 850px;
+    margin: 60px auto 20px;
+    padding: 40px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+.quiz-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.quiz-heading h2 {
+    color: #3b1824;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.quiz-heading p {
+    color: #666;
+}
+
+.quiz-question h3 {
+    color: #a17a45;
+    margin-bottom: 15px;
+}
+
+#question-text {
+    color: #3b1824;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#answer-options {
+    display: grid;
+    gap: 12px;
+}
+
+.answer-option {
+    padding: 15px;
+    background: #f8f5ef;
+    border: 1px solid #e5ded2;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+    color: #3b1824;
+    font-size: 16px;
+}
+
+.answer-option:hover:not(:disabled) {
+    border-color: #a17a45;
+    background: #f1e9dc;
+}
+
+.answer-option.correct-answer {
+    background: #e3f2e5;
+    border-color: #388e3c;
+}
+
+.answer-option.wrong-answer {
+    background: #fbe5e5;
+    border-color: #c62828;
+}
+
+.answer-option:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+#quiz-feedback {
+    margin: 20px 0;
+    font-weight: bold;
+    color: #3b1824;
+}
+
+#next-question,
+#retry-quiz {
+    padding: 13px 28px;
+    background: #3b1824;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#next-question:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#quiz-result {
+    text-align: center;
+    padding: 30px 0;
+}
+
+#quiz-result h3 {
+    color: #3b1824;
+    font-size: 28px;
+}
+
+#final-score {
+    color: #a17a45;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+/* Scoped styles for the lesson quizzes that use reusable class names */
+.wine-quiz .question-number {
+    color: #a17a45;
+}
+
+.wine-quiz .question-text {
+    color: #3b1824;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.wine-quiz .answer-options {
+    display: grid;
+    gap: 12px;
+}
+
+.wine-quiz .quiz-feedback {
+    margin: 20px 0;
+    font-weight: bold;
+    color: #3b1824;
+}
+
+.wine-quiz .next-question,
+.wine-quiz .retry-quiz {
+    padding: 13px 28px;
+    background: #3b1824;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.wine-quiz .next-question:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.wine-quiz .quiz-result {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.wine-quiz .quiz-result h3 {
+    color: #3b1824;
+    font-size: 28px;
+}
+
+.wine-quiz .final-score {
+    color: #a17a45;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+@media (max-width: 600px) {
+    .wine-quiz {
+        padding: 22px;
+        margin: 40px 0;
+    }
+
+    .quiz-heading h2 {
+        font-size: 25px;
+    }
+
+    #question-text {
+        font-size: 18px;
+    }
+}
+
+.explore {
+    padding: 80px 8%;
+    text-align: center;
+    background: #f8f5ef;
+}
+
+.explore-intro {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    color: #666;
+    line-height: 1.7;
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.explore-card {
+    position: relative;
+    min-height: 340px;
+    overflow: hidden;
+    border-radius: 10px;
+    text-align: left;
+    background: #33251e;
+}
+
+.explore-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.explore-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(20, 14, 10, 0.88) 0%,
+        rgba(20, 14, 10, 0.45) 45%,
+        rgba(20, 14, 10, 0.05) 100%
+    );
+}
+
+.explore-card:hover img {
+    transform: scale(1.05);
+}
+
+.explore-card-content {
+    position: absolute;
+    z-index: 2;
+    right: 24px;
+    bottom: 20px;
+    left: 24px;
+    color: white;
+}
+
+.explore-card-content h3 {
+    margin-bottom: 8px;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.explore-card-content p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .explore-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.explore-card .explore-card-content h3,
+.explore-card .explore-card-content p {
+   color: #f2e8d5;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+.explore-card {
+    transition: box-shadow 0.3s ease;
+}
+
+.explore-card:hover {
+    box-shadow: 0 0 0 2px #c9a45c;
+}
+@media (max-width: 600px) {
+    .lesson-section {
+        padding: 40px 6%;
+    }
+
+    .lesson-section h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .lesson-section p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .section-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+}
+/* GRAPE VARIETIES LESSON */
+#grape-lesson {
+    padding: 75px 8%;
+    background: #f8f5ef;
+}
+
+#grape-lesson .section-subtitle,
+#grape-lesson h2 {
+    text-align: center;
+}
+
+#grape-lesson h2 {
+    font-size: 40px;
+    margin: 12px 0 18px;
+}
+
+#grape-lesson .lesson-intro {
+    max-width: 680px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+#grape-lesson .lesson-topic {
+    max-width: 900px;
+    margin: 0 auto 22px;
+    padding: 30px;
+    background: #fff;
+    border-left: 4px solid #c49a54;
+    border-radius: 10px;
+}
+
+#grape-lesson .lesson-topic h3 {
+    margin-bottom: 16px;
+}
+
+#grape-lesson .lesson-topic p {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    #grape-lesson {
+        padding: 45px 6%;
+    }
+
+    #grape-lesson h2 {
+        font-size: 30px;
+    }
+
+    #grape-lesson .lesson-topic {
+        padding: 22px;
+    }
+}
+
