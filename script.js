@@ -2,6 +2,16 @@
 
 // 1. Welcome message in the browser console
 console.log("Welcome to Oenivara! Discover Wine. Understand Wine. Enjoy Wine.");
+// Shuffle answer positions without changing the correct answer.
+function shuffleAnswers(answers) {
+    const shuffled = [...answers];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
+}
+
 
 // 2. Select the Wine School button
 const exploreButton = document.querySelector(".hero-button");
@@ -67,7 +77,7 @@ function loadQuestion() {
     const options = document.getElementById("answer-options");
     options.innerHTML = "";
 
-    question.answers.forEach(answer => {
+    shuffleAnswers(question.answers).forEach(answer => {
         const button = document.createElement("button");
 
         button.textContent = answer;
@@ -189,7 +199,7 @@ function startGrapeQuiz() {
         nextButton.disabled = true;
         options.innerHTML = "";
 
-        questions[current].answers.forEach(answer => {
+        shuffleAnswers(questions[current].answers).forEach(answer => {
             const button = document.createElement("button");
             button.textContent = answer;
             button.type = "button";
@@ -298,7 +308,7 @@ function startTypesQuiz() {
         nextButton.disabled = true;
         options.innerHTML = "";
 
-        questions[current].answers.forEach(answer => {
+        shuffleAnswers(questions[current].answers).forEach(answer => {
             const button = document.createElement("button");
             button.textContent = answer;
             button.type = "button";
@@ -412,7 +422,7 @@ function startTastingQuiz() {
         nextButton.disabled = true;
         options.innerHTML = "";
 
-        questions[current].answers.forEach(answer => {
+        shuffleAnswers(questions[current].answers).forEach(answer => {
             const button = document.createElement("button");
             button.textContent = answer;
             button.type = "button";
@@ -499,7 +509,7 @@ function startCourseQuiz(lesson, questions) {
         nextButton.disabled = true;
         options.innerHTML = "";
 
-        questions[current].answers.forEach(answer => {
+        shuffleAnswers(questions[current].answers).forEach(answer => {
             const button = document.createElement("button");
             button.textContent = answer;
             button.type = "button";
