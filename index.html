@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Oenivara — Discover wine, understand wine and enjoy wine.">
+    <meta name="theme-color" content="#3b1425">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icon.svg">
     <title>Oenivara | Discover Wine</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -895,6 +899,14 @@
     </footer>
 
     <script src="script.js"></script>
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./sw.js")
+                    .catch(error => console.error("OENIVARA offline setup failed:", error));
+            });
+        }
+    </script>
 </body>
 </html>
 
