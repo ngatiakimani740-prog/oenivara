@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#3b1425"/>
+<circle cx="256" cy="256" r="205" fill="none" stroke="#d8b878" stroke-width="5" opacity=".7"/>
+<path d="M178 104h156l-18 151c-5 43-29 70-60 80v55h67v26H189v-26h67v-55c-31-10-55-37-60-80z" fill="#f4ead7"/>
+<path d="M187 127h138l-11 103H198z" fill="#9b4056"/>
+<path d="M256 390v-55" stroke="#d8b878" stroke-width="8" stroke-linecap="round"/>
+<text x="256" y="456" text-anchor="middle" font-family="Georgia,serif" font-size="30" letter-spacing="8" fill="#d8b878">OENIVARA</text>
+</svg>
