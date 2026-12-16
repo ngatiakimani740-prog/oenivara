@@ -1,4 +1,4 @@
-const CACHE_NAME = "oenivara-v3";
+const CACHE_NAME = "oenivara-v4";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -9,7 +9,8 @@ const CORE_ASSETS = [
   "./south-african-wines.html",
   "./four-cs.html",
   "./wine-library.html",
-  "./wine-glossary.html"
+  "./wine-glossary.html",
+  "./south-african-producers.html"
 ];
 
 self.addEventListener("install", event => {
