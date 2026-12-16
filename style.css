@@ -1009,3 +1009,60 @@ a {
     }
 }
 
+
+
+/* OENIVARA 2.0 — country guides and editorial knowledge pages */
+.sa-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(250px, .8fr);
+    gap: 42px;
+    align-items: center;
+    padding: 76px 9%;
+    background: #eee8df;
+}
+.sa-feature-copy { max-width: 720px; }
+.sa-feature h2 { color: #541e2b; font-size: clamp(30px, 4vw, 46px); line-height: 1.15; margin: 10px 0 18px; }
+.sa-feature-copy > p:not(.eyebrow) { color: #625a55; font-size: 17px; max-width: 680px; }
+.sa-feature-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+.sa-feature-link { display: inline-block; padding: 13px 18px; background: #541e2b; color: #fff; text-decoration: none; font-weight: bold; }
+.sa-feature-link span { color: #d8b777; margin-left: 8px; }
+.sa-feature-link-secondary { background: transparent; color: #541e2b; border: 1px solid #9a7950; }
+.sa-feature-note { min-height: 230px; display: flex; flex-direction: column; justify-content: end; gap: 13px; padding: 28px; color: #fff; background: linear-gradient(180deg, rgba(36,19,22,.12), rgba(36,19,22,.92)), url("https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=1000&q=85") center/cover; }
+.sa-feature-kicker { color: #e2c58c; font-size: 11px; letter-spacing: 2px; font-weight: bold; }
+.sa-feature-note strong { font: bold 25px/1.2 Georgia, serif; }
+.sa-feature-note > span:last-child { color: #f1e8dc; font-size: 13px; }
+
+.knowledge-page { background: #f8f5ef; color: #25201e; }
+.knowledge-hero { padding: 92px 9% 82px; color: #fff; background: linear-gradient(110deg, rgba(36,19,22,.96), rgba(84,30,43,.78)), url("https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=1800&q=85") center/cover; }
+.knowledge-hero .eyebrow { color: #d8b777; }
+.knowledge-hero h1 { max-width: 900px; font-size: clamp(42px, 6vw, 70px); line-height: 1.05; margin: 12px 0 22px; }
+.knowledge-hero p:last-child { max-width: 760px; color: #eee2d8; font-size: 18px; }
+.knowledge-wrap { width: min(1120px, 86%); margin: 0 auto; padding: 58px 0; }
+.knowledge-intro { max-width: 850px; color: #625a55; font-size: 18px; }
+.knowledge-section { padding: 34px 0; border-bottom: 1px solid #ded4c8; }
+.knowledge-section h2 { color: #541e2b; font-size: clamp(27px, 3vw, 36px); margin-bottom: 14px; }
+.knowledge-section h3 { color: #541e2b; font-size: 21px; margin: 20px 0 8px; }
+.knowledge-section p, .knowledge-section li { color: #514943; font-size: 16px; }
+.knowledge-section p + p { margin-top: 12px; }
+.knowledge-section ul { padding-left: 22px; margin: 12px 0; }
+.knowledge-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin-top: 22px; }
+.knowledge-card { background: #fff; padding: 24px; border-top: 3px solid #c49a54; box-shadow: 0 8px 24px rgba(36,19,22,.05); }
+.knowledge-card h3 { margin-top: 0; }
+.knowledge-tag { display: inline-block; color: #76552d; background: #f0e5d2; padding: 5px 9px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px; }
+.knowledge-callout { margin: 24px 0; padding: 22px 25px; background: #eee8df; border-left: 4px solid #c49a54; }
+.knowledge-callout strong { color: #541e2b; }
+.knowledge-sources a { color: #6d293a; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.knowledge-footer { padding: 30px 9%; background: #241316; color: #e9dfd5; }
+.knowledge-footer a { color: #e0bd7b; }
+.knowledge-back { display: inline-block; margin-top: 24px; color: #e0bd7b; text-decoration: none; }
+.knowledge-nav { display:flex; flex-wrap:wrap; gap:18px; align-items:center; }
+.knowledge-nav a { color:#f8f5ef; text-decoration:none; font-size:14px; }
+@media (max-width: 760px) {
+    .sa-feature { grid-template-columns: 1fr; padding: 55px 7%; }
+    .sa-feature-note { min-height: 190px; }
+    .knowledge-hero { padding: 68px 7% 58px; }
+    .knowledge-wrap { width: 86%; padding: 38px 0; }
+    .knowledge-grid { grid-template-columns: 1fr; }
+    .nav-links { flex-wrap: wrap; gap: 12px 18px; justify-content: flex-end; }
+    header { padding: 18px 6%; }
+}
