@@ -10,7 +10,8 @@ const CORE_ASSETS = [
   "./four-cs.html",
   "./wine-library.html",
   "./wine-glossary.html",
-  "./south-african-producers.html"
+  "./south-african-producers.html",
+  "./south-african-masterclass.html"
 ];
 
 self.addEventListener("install", event => {
